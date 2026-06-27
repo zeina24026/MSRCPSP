@@ -1,0 +1,32 @@
+{
+  "activities": {
+    "A1": {
+      "duration": 3,
+      "predecessors": [],
+      "requirements": [
+        {"skill": "S1", "level": 1, "amount": 1}
+      ]
+    },
+    "A2": {
+      "duration": 2,
+      "predecessors": ["A1"],
+      "requirements": [
+        {"skill": "S1", "level": 1, "amount": 1}
+      ]
+    }
+  },
+  "resources": [
+    {
+      "id": "R1",
+      "skills": {"S1": 1},
+      "fixed_cost": 10,
+      "variable_cost": 5
+    },
+    {
+      "id": "R2",
+      "skills": {"S1": 2},
+      "fixed_cost": 12,
+      "variable_cost": 4
+    }
+  ]
+}
